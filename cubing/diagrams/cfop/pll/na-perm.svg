@@ -1,9 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 152.8 152.8" width="152.8" height="152.8">
-  <defs>
-    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
-      <path d="M 0 0 L 10 5 L 0 10 z" fill="#111111"/>
-    </marker>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6.00 -6.00 152.80 152.80" width="152.80" height="152.80">
   <rect x="10.40" y="10.40" width="40.00" height="40.00" rx="3.20" fill="#FFD500" stroke="#888888" stroke-width="1.5"/>
   <rect x="50.40" y="10.40" width="40.00" height="40.00" rx="3.20" fill="#FFD500" stroke="#888888" stroke-width="1.5"/>
   <rect x="90.40" y="10.40" width="40.00" height="40.00" rx="3.20" fill="#FFD500" stroke="#888888" stroke-width="1.5"/>
@@ -25,8 +20,6 @@
   <polygon points="132.00,10.40 140.80,14.80 140.80,51.87 132.00,50.40" fill="#FF5800" stroke="#888888" stroke-width="1.5" stroke-linejoin="round"/>
   <polygon points="132.00,50.40 140.80,51.87 140.80,88.93 132.00,90.40" fill="#FF5800" stroke="#888888" stroke-width="1.5" stroke-linejoin="round"/>
   <polygon points="132.00,90.40 140.80,88.93 140.80,126.00 132.00,130.40" fill="#C41E3A" stroke="#888888" stroke-width="1.5" stroke-linejoin="round"/>
-  <line x1="107.01" y1="33.79" x2="33.79" y2="107.01" stroke="#111111" stroke-width="1.8" marker-end="url(#ah)"/>
-  <line x1="33.79" y1="107.01" x2="107.01" y2="33.79" stroke="#111111" stroke-width="1.8" marker-end="url(#ah)"/>
-  <line x1="35.20" y1="70.40" x2="105.60" y2="70.40" stroke="#111111" stroke-width="1.8" marker-end="url(#ah)"/>
-  <line x1="105.60" y1="70.40" x2="35.20" y2="70.40" stroke="#111111" stroke-width="1.8" marker-end="url(#ah)"/>
+  <line x1="101.28" y1="39.52" x2="39.52" y2="101.28" stroke="#111111" stroke-width="1.80" stroke-linecap="round"/><polygon points="33.79,107.01 36.98,97.46 43.34,103.82" fill="#111111"/><polygon points="107.01,33.79 103.82,43.34 97.46,36.98" fill="#111111"/>
+  <line x1="43.30" y1="70.40" x2="97.50" y2="70.40" stroke="#111111" stroke-width="1.80" stroke-linecap="round"/><polygon points="105.60,70.40 96.60,74.90 96.60,65.90" fill="#111111"/><polygon points="35.20,70.40 44.20,65.90 44.20,74.90" fill="#111111"/>
 </svg>

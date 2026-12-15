@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script type="importmap">
+      {
+        "imports": {
+          "cubing/scramble": "../vendor/cubing/scramble/index.js",
+          "cubing/alg": "../vendor/cubing/alg/index.js"
+        }
+      }
+    </script>
+    <script>
+      // Set the html.dark class before first paint so the page doesn't flash
+      // light-then-dark on load. Kept in sync with src/lib/theme.svelte.ts.
+      (function () {
+        try {
+          var saved = localStorage.getItem("cubing_theme");
+          var prefersDark =
+            window.matchMedia &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches;
+          var dark = saved === "dark" || (saved !== "light" && prefersDark);
+          if (dark) document.documentElement.classList.add("dark");
+        } catch (_) {}
+      })();
+    </script>
+    <link href="../_app/immutable/entry/start.BDXfz4k9.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/4WHoP0SJ.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/dX74rd97.js" rel="modulepreload">
+		<link href="../_app/immutable/entry/app.DvFmtObJ.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/kNaey6uv.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/xihTtKlq.js" rel="modulepreload">
+		<link href="../_app/immutable/nodes/0.BjHSnxYG.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/CnAvp1kK.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/perTQawo.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/DzlwOIrR.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/CjlY_f_m.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/C1WKXp75.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/BEVjgefZ.js" rel="modulepreload">
+		<link href="../_app/immutable/nodes/8.Diq43gf_.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/BpVz-y1J.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/bmv7oO54.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/CzQ6MQig.js" rel="modulepreload">
+		
+		<link href="../_app/immutable/assets/0.e1xEA8LD.css" rel="stylesheet">
+		<link href="../_app/immutable/assets/8.CSnHwutG.css" rel="stylesheet">
+  </head>
+  <body>
+    <div style="display: contents">
+			<script>
+				{
+					__sveltekit_1nsn1ro = {
+						base: new URL("..", location).pathname.slice(0, -1),
+						assets: "/cubing"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					Promise.all([
+						import("../_app/immutable/entry/start.BDXfz4k9.js"),
+						import("../_app/immutable/entry/app.DvFmtObJ.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element);
+					});
+				}
+			</script>
+		</div>
+  </body>
+</html>

@@ -1,0 +1,1 @@
+function e(e){let t=e/1e3;if(t<60)return t.toFixed(2);let n=Math.floor(t/60);return`${n}:${(t-n*60).toFixed(2).padStart(5,`0`)}`}function t(t){return t===null?`—`:t===`DNF`?`DNF`:e(t)}function n(e){return new Date(e).toLocaleString(void 0,{month:`short`,day:`numeric`,hour:`numeric`,minute:`2-digit`})}export{n,e as r,t};
